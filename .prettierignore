@@ -1,0 +1,6 @@
+dist
+node_modules
+posts
+briefs
+coverage
+package-lock.json

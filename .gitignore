@@ -1,0 +1,29 @@
+node_modules/
+dist/
+coverage/
+
+# secrets — note: catches both `.env` and the legacy `env` (no dot)
+.env
+env
+.env.local
+.env.*.local
+
+# logs / temp
+*.log
+.DS_Store
+.tsbuildinfo
+
+# editors
+.vscode/
+!.vscode/extensions.json
+.idea/*
+!.idea/.gitignore
+
+# Claude Code local
+.claude/
+
+# local scratch (placeholder images, throwaway artifacts)
+.local/
+
+# batch-refresh previews are regenerable scratch; palette samples ARE committed
+samples/batch-refresh/
